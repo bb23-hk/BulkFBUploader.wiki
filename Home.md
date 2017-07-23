@@ -7,3 +7,5 @@ It allow you to select a number of photos, perform resize and a few common photo
 The source code could be compiled on Visual Studio 2017 with c# library. It does require the following package from NuGet:
 * [Facebook 7.0.6](https://github.com/facebook-csharp-sdk/facebook-csharp-sdk) by Outercurve Foundation
 * [ImageProcessor 2.5.4](https://www.nuget.org/packages/ImageProcessor/) by James Jackson-South
+
+Please visit [User Guide](https://bb23-hk.github.io/BulkFBUploader/BulkFBUploader/help/index.html) for detail operation.
