@@ -9,3 +9,7 @@ The source code could be compiled on Visual Studio 2017 with c# library. It does
 * [ImageProcessor 2.5.4](https://www.nuget.org/packages/ImageProcessor/) by James Jackson-South
 
 Please visit [User Guide](https://bb23-hk.github.io/BulkFBUploader/BulkFBUploader/help/index.html) for detail operation.
+
+Our [Privacy Policy](https://bb23-hk.github.io/BulkFBUploader/BulkFBUploader/help/privacy.html).
+
+Our [Terms of Service](https://bb23-hk.github.io/BulkFBUploader/BulkFBUploader/help/termofservice.html).
