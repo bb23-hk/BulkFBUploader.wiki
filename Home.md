@@ -2,7 +2,7 @@ Welcome to the BulkFBUploader wiki!
 
 BulkFBUploader is a simple Windows program runs on Windows 10 Creator Edition. That is, require .Net 4.5 or above.
 
-It allow you to select a number of photos, perform resize and a few common photo operation, then upload to Facebook, either on your wall or your personal page.
+It allows you to select a number of photos, perform resize and a few common photo processing, then upload to Facebook, either on your wall or your personal page.
 
 The source code could be compiled on Visual Studio 2017 with c# library. It does require the following package from NuGet:
 * [Facebook 7.0.6](https://github.com/facebook-csharp-sdk/facebook-csharp-sdk) by Outercurve Foundation
